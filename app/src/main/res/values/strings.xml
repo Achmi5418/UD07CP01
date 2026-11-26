@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">UD07CP01</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="pelicula">Película</string>
+    <string name="descripcion">Descripción</string>
+    <string name="volver">Volver</string>
+    <string name="eliminar_todas_peliculas">Eliminar todas las películas</string>
+    <string name="confirmar_eliminar_todas">¿Estás seguro de que quieres eliminar todas las películas?</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="deshacer">Deshacer</string>
+    <string name="todas_peliculas_eliminadas">Se han eliminado todas las películas</string>
+    <string name="detalle_visto">Has visitado: %1$s</string>
+    <string name="detalle_descripcion">Descripción: %1$s</string>
+    <string name="detalle_anio">Año: %1$d</string>
+    <string name="detalle_duracion">Duración: %1$d min</string>
+    <string name="detalle_pais">Nacionalidad: %1$s</string>
+    <string name="anio">Año</string>
+    <string name="duracion">Duración</string>
+    <string name="pais">País</string>
+    <string name="item_pelicula_info">%1$d · %2$d min · %3$s</string>
+    <string name="modificar">Editar</string>
+    <string name="eliminar_pelicula">Eliminar</string>
+    <string name="pelicula_modificada">Película modificada</string>
+    <string name="pelicula_eliminada">Película eliminada</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="guardar_cambios">Cambiar</string>
+    <string name="titulo_requerido">Escribe un título</string>
+    <string name="confirmar_eliminar_pelicula">¿Estás seguro de que quieres eliminar «%1$s»?</string>
+</resources>

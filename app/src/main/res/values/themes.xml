@@ -1,0 +1,8 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.UD07CP01" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.UD07CP01" parent="Base.Theme.UD07CP01" />
+
+    <style name="Theme.UD07CP01.Detalle" parent="Theme.Material3.DayNight" />
+</resources>
